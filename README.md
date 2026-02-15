@@ -31,7 +31,7 @@ This Power BI project delivers a strategic analysis for an online retailer, focu
 ## 📸 Screenshots
 | Executive Summary | Shipping & What-If | Market Basket |
 | :--- | :--- | :--- |
-| ![Summary](Screenshots/Executive Summary.png) | ![Shipping](Screenshots/Shipping Metrics.png) | ![MBA](Screenshots/Market Basket Analysis.png) |
+| ![Summary](Screenshots/Executive_Summary.png) | ![Shipping](Screenshots/Shipping_Metrics.png) | ![MBA](Screenshots/Market_Basket_Analysis.png) |
 
 ## ⚙️ Setup Instructions
 1.  **File:** Open `E-commerce_Analysis.pbix` in Power BI Desktop.
